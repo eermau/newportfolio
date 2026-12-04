@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Navigaatio -->
@@ -16,9 +18,9 @@
             <a href="#etusivu" class="logo">Portfolio</a>
 
             <ul class="nav-links">
+                <li><a href="#projektit">Projektit</a></li>
                 <li><a href="#minusta">Minusta</a></li>
                 <li><a href="#taidot">Taidot</a></li>
-                <li><a href="#projektit">Projektit</a></li>
                 <li><a href="#yhteystiedot">Yhteystiedot</a></li>
             </ul>
         </nav>
@@ -32,143 +34,204 @@
                 <p class="eyebrow">Tervetuloa portfoliooni</p>
                 <h1>Hei, olen <span>Eerikki Esimerkki</span></h1>
                 <p>
-                    opiskelen ohjelmistokehitystä ja tällä sivulla esittelen tekemiäni töitä.
+                    Opiskelen ohjelmistokehitystä ja tällä sivulla esittelen tekemiäni töitä.
                 </p>
 
                 <a href="#projektit" class="button">Tutustu projekteihini</a>
             </div>
         </section>
 
+        <!-- Projektit -->
+        <section id="projektit" class="section">
+            <div class="container">
+                <h2>Töitäni</h2>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/cover-taitaja.png" alt="" width="768" height="512" loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Taitaja-semifinaali (2024)</h3>
+
+                            <p>
+                                Taitaja semifinaalityö vuodelta 2024. Aiheena oli lähiruokaa tarjoava verkkokauppa.
+                                Tässä valmiina annettu ohjeistus sekä ulkoasusuunnitelma jota tuli noudattaa.
+                            </p>
+
+                            <p class="technologies">
+                                <strong>Teknologiat:</strong>
+                                PHP, JavaScript ja MySQL
+                            </p>
+                            <a href="https://esimerkki.eermau.treok.io/" class="project-link" target="_blank"
+                                rel="noopener">
+                                Katso projekti
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/cover-notes-demo.png" alt="" width="768" height="512" loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Notes-demo (2026)</h3>
+
+                            <p>
+                                Tämä on pieni React-sovellus jossa PHP-backend. Käyttäjä voi rekisteröityä ja hallita
+                                muistiinpanojaan.
+                            </p>
+                            <p class="technologies">
+                                <strong>Teknologiat:</strong>
+                                React, PHP, MySQL
+                            </p>
+
+                            <a href="https://notestest.eermau.treok.io/" class="project-link" target="_blank"
+                                rel="noopener">
+                                Katso projekti
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/cover-yrittajyyspeli.png" alt="" width="768" height="512" loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Yrittäjyyspeli (2026)</h3>
+
+                            <p>
+                                Yrittäjyyspeli jossa voi kokeilla erilaisten yritysten perustamista. React-sovellus
+                                jossa PHP-backend.
+                            </p>
+                            <p class="technologies">
+                                <strong>Teknologiat:</strong>
+                                React, PHP, MySQL
+                            </p>
+
+                            <a href="https://yrityspelidemo.eermau.treok.io/index.html" class="project-link"
+                                target="_blank" rel="noopener">
+                                Katso projekti
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/cover-life-talouspeli.png" alt="" width="768" height="512" loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Talouspeli (2026)</h3>
+
+                            <p>
+                                Opetuspeli, jossa voi seurata kuvitteellisen henkilön talousvalintojen vaikutuksia.
+                            </p>
+                            <p class="technologies">
+                                <strong>Teknologiat:</strong>
+                                React, PHP, MySQL
+                            </p>
+
+                            <a href="https://life.eermau.treok.io/" class="project-link" target="_blank" rel="noopener">
+                                Katso projekti
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/cover-tyottomyystilasto.png" alt="" width="768" height="512" loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="project-content">
+                            <h3>Työttömyystilasto (2026)</h3>
+
+                            <p>
+                                Työkalu, joka piirtää viivakaavioita Tilastokeskuksen työttömyysdatasta. Hyödyntää
+                                stat.fi API:a.
+                            </p>
+                            <p class="technologies">
+                                <strong>Teknologiat:</strong>
+                                HTML, CSS, JavaScript
+                            </p>
+
+                            <a href="https://tivistats.eermau.treok.io/" class="project-link" target="_blank"
+                                rel="noopener">
+                                Katso projekti
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
 
         <!-- Minusta -->
         <section id="minusta" class="section">
             <div class="container">
-                <p class="section-label">01 — Minusta</p>
                 <h2>Minusta</h2>
 
                 <div class="about-content">
                     <div>
                         <p>
-                            Olen web-kehityksestä kiinnostunut opiskelija. Nautin
-                            verkkosivujen ja sovellusten suunnittelusta,
-                            rakentamisesta sekä uusien teknologioiden
-                            oppimisesta.
+                            Olen web-kehityksestä kiinnostunut opiskelija ja pidän uusien asioiden oppimisesta.
+                            Pyrin hyödyntämään tekoälytyökaluja töissäni silloin kun ne sopivat tarkoitukseen.
+
                         </p>
                     </div>
                 </div>
             </div>
         </section>
 
-
         <!-- Taidot -->
         <section id="taidot" class="section section-light">
             <div class="container">
-                <p class="section-label">02 — Osaaminen</p>
                 <h2>Taidot</h2>
 
                 <div class="skills-grid">
                     <div class="skill-card">
-                        <span class="skill-number">01</span>
                         <h3>HTML & CSS</h3>
-                        <p>Responsiivisten ja visuaalisesti tyylikkäiden käyttöliittymien toteuttaminen.</p>
+                        <p>Osaan keskeiset asiat ja pystyn hyödyntämään erilaisia lähteitä luodessani sovellusten
+                            ulkoasun.
+                        </p>
                     </div>
 
                     <div class="skill-card">
-                        <span class="skill-number">02</span>
                         <h3>React</h3>
-                        <p>Interaktiivisten käyttöliittymien ja verkkosovellusten kehittäminen.</p>
+                        <p>Useimmat projektini ovat nykyisin olleet React-sovelluksia. Olen käyttänyt PHP- ja
+                            Node.js-backendiä töissäni.</p>
                     </div>
 
                     <div class="skill-card">
-                        <span class="skill-number">03</span>
                         <h3>PHP</h3>
-                        <p>Dynaamisten verkkosivujen ja palvelinpuolen toimintojen toteuttaminen.</p>
+                        <p>Olen tehnyt erilaisia PHP-sovelluksia. Usein hyödynnetty myös JavaScriptiä töissä.</p>
                     </div>
 
                     <div class="skill-card">
-                        <span class="skill-number">04</span>
                         <h3>SQL</h3>
-                        <p>Tietokantojen suunnittelu, kyselyt ja tietojen käsittely.</p>
+                        <p>SQL-kieli on tuttua tietokantapohjaisista sovelluksista. Yleensä käytössä on ollut MySQL.</p>
                     </div>
 
                     <div class="skill-card">
-                        <span class="skill-number">05</span>
                         <h3>WordPress</h3>
-                        <p>WordPress-sivustojen rakentaminen, muokkaaminen ja ylläpito.</p>
+                        <p>Olen kokeillut WordPress-sivustojen rakentamista.</p>
                     </div>
                 </div>
             </div>
         </section>
-
-
-        <!-- Projektit -->
-        <section id="projektit" class="section">
-            <div class="container">
-                <p class="section-label">03 — Työt</p>
-                <h2>Töitäni</h2>
-
-                <div class="projects-grid">
-
-                    <!-- Projekti 1 -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/project_taitaja.png" alt="Projektin 1 kuva">
-                        </div>
-
-                        <div class="project-content">
-                            <span class="project-number">01</span>
-                            <h3>Taitaja-semifinaali (2024)</h3>
-
-                            <p>
-                                Taitaja semifinaalityö vuodelta 2024. Aiheena oli lähiruokaa tarjoava verkkokauppa. Tässä valmiina annettu ohjeistus sekä ulkoasusuunnitelma jota tuli noudattaa.
-                            </p>
-    
-                            <p class="technologies">
-                                <strong>Teknologiat:</strong>
-                                PHP, JavaScript ja MySQL
-                            </p>
-                            <a href="https://esimerkki.eermau.treok.io/" class="project-link" target="_blank">
-                                Katso projekti →
-                            </a>
-                        </div>
-                    </article>
-
-
-                    <!-- Projekti 2 -->
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="images/project_notes.png" alt="Notes-demo">
-                        </div>
-
-                        <div class="project-content">
-                            <span class="project-number">02</span>
-                            <h3>Notes-demo (2026)</h3>
-
-                            <p>
-                                Tämä on pieni React-sovellus jossa PHP-backend. Käyttäjä voi rekisteröityä ja hallita muistiinpanojaan.
-                             </p>
-                             <p class="technologies">
-                                <strong>Teknologiat:</strong>
-                                React, PHP, MySQL
-                            </p>
-
-                            <a href="https://notestest.eermau.treok.io/" class="project-link" target="_blank">
-                                Katso projekti →
-                            </a>
-                        </div>
-                    </article>
-
-
-
-                </div>
-            </div>
-        </section>
-
 
         <!-- Yhteystiedot -->
         <section id="yhteystiedot" class="section contact-section">
             <div class="container">
-                <p class="section-label">04 — Ota yhteyttä</p>
                 <h2>Yhteystiedot</h2>
 
                 <div class="contact-content">
@@ -189,11 +252,11 @@
 
     </main>
 
-
     <!-- Footer -->
     <footer class="footer">
         <p>© 2026 Eerikki Esimerkki. Kaikki oikeudet pidätetään.</p>
     </footer>
 
 </body>
+
 </html>
