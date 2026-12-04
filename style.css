@@ -10,9 +10,13 @@
     --width: 76rem;
 }
 
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     margin: 0;
@@ -22,16 +26,25 @@ body {
     line-height: 1.6;
 }
 
-h1, h2, h3, p { margin: 0; }
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
 
-a { color: inherit; }
+a {
+    color: inherit;
+}
 
 a:focus-visible {
     outline: 3px solid currentColor;
     outline-offset: 5px;
 }
 
-.navbar, .container, .hero-content {
+.navbar,
+.container,
+.hero-content {
     width: min(100% - var(--gutter) * 2, var(--width));
     margin-inline: auto;
 }
@@ -84,7 +97,9 @@ a:focus-visible {
     text-decoration: none;
 }
 
-.nav-links a:hover { text-decoration: underline; }
+.nav-links a:hover {
+    text-decoration: underline;
+}
 
 .hero {
     position: relative;
@@ -117,7 +132,9 @@ a:focus-visible {
     letter-spacing: -.06em;
 }
 
-.hero h1 span { color: var(--yellow); }
+.hero h1 span {
+    color: var(--yellow);
+}
 
 .eyebrow {
     font-size: .9rem;
@@ -142,10 +159,17 @@ a:focus-visible {
     text-decoration: none;
 }
 
-.button:hover { background: var(--paper); }
-.button:focus-visible { outline-color: var(--paper); }
+.button:hover {
+    background: var(--paper);
+}
 
-.section { padding-block: clamp(3rem, 7vw, 6rem); }
+.button:focus-visible {
+    outline-color: var(--paper);
+}
+
+.section {
+    padding-block: clamp(3rem, 7vw, 6rem);
+}
 
 .section h2 {
     margin-bottom: clamp(1.25rem, 3vw, 2.25rem);
@@ -154,15 +178,19 @@ a:focus-visible {
     letter-spacing: -.045em;
 }
 
-.section-light { background: var(--sage); }
+.section-light {
+    background: var(--sage);
+}
 
-.projects-grid, .skills-grid {
+.projects-grid,
+.skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
     gap: 1.25rem;
 }
 
-.project-card, .skill-card {
+.project-card,
+.skill-card {
     border: 1px solid var(--border);
     border-radius: 1rem;
     background: var(--paper);
@@ -193,13 +221,18 @@ a:focus-visible {
     padding: clamp(1.15rem, 2.4vw, 1.75rem);
 }
 
-.project-content h3, .skill-card h3 {
+.project-content h3,
+.skill-card h3 {
     font-size: 1.3rem;
     line-height: 1.2;
     letter-spacing: -.025em;
 }
 
-.project-content p, .about-content, .skill-card p { color: var(--muted); }
+.project-content p,
+.about-content,
+.skill-card p {
+    color: var(--muted);
+}
 
 .technologies {
     margin-top: auto;
@@ -227,8 +260,13 @@ a:focus-visible {
     font-size: 1.15rem;
 }
 
-.skill-card { padding: 1.4rem; }
-.skill-card p { margin-top: .55rem; }
+.skill-card {
+    padding: 1.4rem;
+}
+
+.skill-card p {
+    margin-top: .55rem;
+}
 
 .contact-section {
     background: var(--blue);
@@ -251,7 +289,9 @@ a:focus-visible {
     font-weight: 700;
 }
 
-.contact-item a { color: var(--yellow); }
+.contact-item a {
+    color: var(--yellow);
+}
 
 .footer {
     padding: 1rem var(--gutter);
@@ -262,9 +302,13 @@ a:focus-visible {
 }
 
 @media (max-width: 56rem) {
-    .hero::after { display: none; }
+    .hero::after {
+        display: none;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
+    html {
+        scroll-behavior: auto;
+    }
 }
